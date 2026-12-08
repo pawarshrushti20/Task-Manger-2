@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team Task Manager</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<main class="app">
+    <header>
+        <div class="eyebrow">TEAM WORKSPACE</div>
+        <h1>Task Manager</h1>
+        <p class="subtitle">A simple shared list for keeping work moving.</p>
+    </header>
+
+    <form id="task-form" class="add-form">
+        <label class="sr-only" for="task-title">Task title</label>
+        <input id="task-title" name="title" type="text" placeholder="What needs to be done?" maxlength="200" autocomplete="off">
+        <button type="submit">＋ Add task</button>
+    </form>
+    <p id="message" class="message" role="alert" aria-live="polite"></p>
+
+    <section class="task-panel">
+        <div class="panel-heading">
+            <h2>Your tasks</h2>
+            <span id="task-count" class="count">0 tasks</span>
+        </div>
+        <ul id="task-list" class="task-list"></ul>
+        <p id="empty-state" class="empty-state">No tasks yet. Add your first task above.</p>
+    </section>
+    <footer>Changes are saved automatically.</footer>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>
